@@ -1,0 +1,53 @@
+
+== agent: 8220 PRs
+  changed after the last approval: 980/8220 = 11.9% [11.2, 12.6]
+  changed and unseen (strict):     659/8220 = 8.0% [7.4, 8.6]
+  of the changed: head reviewed later 12/980 = 1.2% [0.7, 2.1] | only merges 76/980 = 7.8% [6.2, 9.6] | history rewritten 163/980 = 16.6% [14.4, 19.1]
+  measurable 920/980 = 93.9% [92.2, 95.2] {'cut off': 58, 'empty diff': 2}
+  share of new lines, median 0.061 [0.051, 0.072] | quarters [0.009, 0.25] | new lines, median 7.000 [5.500, 8.000]
+  no new line 120/920 = 13.0% [11.0, 15.4] | at most 10% new 541/920 = 58.8% [55.6, 61.9] | over half new 113/920 = 12.3% [10.3, 14.6]
+  PRs with new lines in: {'code': '487/800 = 60.9% [57.4, 64.2]', 'tests': '234/800 = 29.2% [26.2, 32.5]', 'docs': '217/800 = 27.1% [24.2, 30.3]', 'settings': '169/800 = 21.1% [18.4, 24.1]', 'generated': '27/800 = 3.4% [2.3, 4.9]'}
+  touching a sensitive path: 112/800 = 14.0% [11.8, 16.6]
+
+== other: 6332 PRs
+  changed after the last approval: 704/6332 = 11.1% [10.4, 11.9]
+  changed and unseen (strict):     582/6332 = 9.2% [8.5, 9.9]
+  of the changed: head reviewed later 5/704 = 0.7% [0.3, 1.7] | only merges 48/704 = 6.8% [5.2, 8.9] | history rewritten 164/704 = 23.3% [20.3, 26.6]
+  measurable 656/704 = 93.2% [91.1, 94.8] {'cut off': 47, 'empty diff': 1}
+  share of new lines, median 0.072 [0.059, 0.090] | quarters [0.014, 0.293] | new lines, median 9.000 [7.000, 11.000]
+  no new line 71/656 = 10.8% [8.7, 13.4] | at most 10% new 370/656 = 56.4% [52.6, 60.1] | over half new 81/656 = 12.3% [10.0, 15.1]
+  PRs with new lines in: {'code': '383/585 = 65.5% [61.5, 69.2]', 'tests': '161/585 = 27.5% [24.1, 31.3]', 'docs': '157/585 = 26.8% [23.4, 30.6]', 'settings': '125/585 = 21.4% [18.2, 24.9]', 'generated': '33/585 = 5.6% [4.0, 7.8]'}
+  touching a sensitive path: 85/585 = 14.5% [11.9, 17.6]
+
+== agent, by tool
+  Claude_Code: changed 445/3292 = 13.5% [12.4, 14.7] | strict 340/3292 = 10.3% [9.3, 11.4]
+  Copilot: changed 406/4038 = 10.1% [9.2, 11.0] | strict 220/4038 = 5.4% [4.8, 6.2]
+  Cursor: changed 29/135 = 21.5% [15.4, 29.1] | strict 21/135 = 15.6% [10.4, 22.6]
+  Devin: changed 14/124 = 11.3% [6.8, 18.1] | strict 10/124 = 8.1% [4.4, 14.2]
+  Google_Jules: changed 8/91 = 8.8% [4.5, 16.4] | strict 4/91 = 4.4% [1.7, 10.8]
+  OpenAI_Codex: changed 78/540 = 14.4% [11.7, 17.7] | strict 64/540 = 11.9% [9.4, 14.9]
+
+== agent, by size
+  (-1.0, 50.0]: changed 237/3774 = 6.3% [5.5, 7.1] | strict 145/3774 = 3.8% [3.3, 4.5]
+  (50.0, 200.0]: changed 267/2058 = 13.0% [11.6, 14.5] | strict 190/2058 = 9.2% [8.1, 10.6]
+  (200.0, 1000.0]: changed 322/1597 = 20.2% [18.3, 22.2] | strict 216/1597 = 13.5% [11.9, 15.3]
+  (1000.0, 1000000000000.0]: changed 154/791 = 19.5% [16.9, 22.4] | strict 108/791 = 13.7% [11.4, 16.2]
+
+== other, by size
+  (-1.0, 50.0]: changed 174/3199 = 5.4% [4.7, 6.3] | strict 123/3199 = 3.8% [3.2, 4.6]
+  (50.0, 200.0]: changed 167/1374 = 12.2% [10.5, 14.0] | strict 146/1374 = 10.6% [9.1, 12.4]
+  (200.0, 1000.0]: changed 227/1148 = 19.8% [17.6, 22.2] | strict 191/1148 = 16.6% [14.6, 18.9]
+  (1000.0, 1000000000000.0]: changed 136/611 = 22.3% [19.1, 25.7] | strict 122/611 = 20.0% [17.0, 23.3]
+
+== paired, 6331 repositories with both
+  changed: agent 11.9% other 11.1% difference 0.774 [-0.253, 1.816] points | only agent 595, only other 546, McNemar p=0.16
+    adjusted odds ratios: agent 1.17 [1.02, 1.33], log size 1.54 [1.45, 1.64], log commits before 0.68 [0.59, 0.78]
+  unseen: agent 8.4% other 9.2% difference -0.806 [-1.753, 0.095] points | only agent 436, only other 487, McNemar p=0.1
+    adjusted odds ratios: agent 0.99 [0.85, 1.15], log size 1.63 [1.52, 1.76], log commits before 0.57 [0.49, 0.67]
+
+reviews over 100: 2 | commits over 100: 16
+
+== supporting figures
+  agent: median size 63 lines | changed, and every later commit by the approver: 233/980 = 23.8% [21.2, 26.5] | at least one new line, of all PRs: 800/8220 = 9.7% [9.1, 10.4]
+  other: median size 49 lines | changed, and every later commit by the approver: 70/704 = 9.9% [7.9, 12.4] | at least one new line, of all PRs: 585/6332 = 9.2% [8.6, 10.0]
+  paired sizes, median: agent 62.0 other 49.0
