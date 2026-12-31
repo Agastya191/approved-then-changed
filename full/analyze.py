@@ -44,3 +44,9 @@ for g in ("agent", "other"):
     x = d[d.group == g]; c = x[x.changed]; alone = c[~c.by_other & ~c.merges_only & ~c.head_reviewed]
     print(f"  {g}: median size {x['size'].median():.0f} lines | changed, and every later commit by the approver: {w(len(alone), len(c))} | at least one new line, of all PRs: {w(int((c.new > 0).sum()), len(x))}")
 print("  paired sizes, median: agent", a["size"].median(), "other", b["size"].median())
+print("\n== figure: share of new lines in changed PRs, percent of measured PRs")
+m = d[d.changed & (d.why == "")]; share = m.new / m.full
+bins = pd.cut(share, [-1, 0, .1, .25, .5, 1], labels=["none", "up to 10%", "10 to 25%", "25 to 50%", "over 50%"])
+for g in ("agent", "other"):
+    x = bins[m.group == g]
+    for k in bins.cat.categories: print(f"  {g}, {k}: {w(int((x == k).sum()), len(x))}")

@@ -51,3 +51,15 @@ reviews over 100: 2 | commits over 100: 16
   agent: median size 63 lines | changed, and every later commit by the approver: 233/980 = 23.8% [21.2, 26.5] | at least one new line, of all PRs: 800/8220 = 9.7% [9.1, 10.4]
   other: median size 49 lines | changed, and every later commit by the approver: 70/704 = 9.9% [7.9, 12.4] | at least one new line, of all PRs: 585/6332 = 9.2% [8.6, 10.0]
   paired sizes, median: agent 62.0 other 49.0
+
+== figure: share of new lines in changed PRs, percent of measured PRs
+  agent, none: 120/920 = 13.0% [11.0, 15.4]
+  agent, up to 10%: 421/920 = 45.8% [42.6, 49.0]
+  agent, 10 to 25%: 151/920 = 16.4% [14.2, 18.9]
+  agent, 25 to 50%: 115/920 = 12.5% [10.5, 14.8]
+  agent, over 50%: 113/920 = 12.3% [10.3, 14.6]
+  other, none: 71/656 = 10.8% [8.7, 13.4]
+  other, up to 10%: 299/656 = 45.6% [41.8, 49.4]
+  other, 10 to 25%: 107/656 = 16.3% [13.7, 19.3]
+  other, 25 to 50%: 98/656 = 14.9% [12.4, 17.9]
+  other, over 50%: 81/656 = 12.3% [10.0, 15.1]
